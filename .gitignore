@@ -1,0 +1,18 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Cisco Packet Tracer temporary/backup files
+*.pkt.bak
+*.pka.bak
+*.tmp
+
+# Wireshark temporary files
+*.pcapng.tmp
+*.pcap.tmp
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
